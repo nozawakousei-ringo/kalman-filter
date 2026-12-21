@@ -1,4 +1,4 @@
-# Kalman Filter — 方位の不確かさは位置の推定にどう効くか
+# Kalman Filter
 
 PythonとNumPyで、線形カルマンフィルタ（KF）、拡張カルマンフィルタ（EKF）、Unscented Kalman Filter（UKF）を実装しました。各手法でスカラー観測とベクトル観測を扱えるようにし、予測と観測更新を共通の `update()` にまとめています。
 
